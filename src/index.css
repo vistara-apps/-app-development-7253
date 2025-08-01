@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.drag-over {
+  @apply border-2 border-dashed border-primary-500 bg-primary-50;
+}
+
+.video-preview {
+  @apply rounded-lg shadow-lg border border-gray-200;
+}
+
+.asset-item {
+  @apply cursor-pointer hover:scale-105 transition-transform duration-200;
+}
+
+.asset-item:hover {
+  @apply shadow-lg;
+}
